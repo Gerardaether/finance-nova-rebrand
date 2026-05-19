@@ -1,0 +1,474 @@
+2026-02-24T16:23:25.736Z [console][error] Uncaught Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/#problemas" tree={[...]} cacheNode={{lazyData:null, ...}} segmentPath={[...]}>
+          <SegmentViewNode type="page" pagePath="/orchids-p...">
+            <SegmentTrieNode>
+            <Home>
+              <div data-orchids-id="src/app/pa..." data-orchids-name="div" className="flex flex-...">
+                <Navbar>
+                <section>
+                <section>
+                <section>
+                <section>
+                <section>
+                <div>
+                <section>
+                <section>
+                <section>
+                <section>
+                <ROICalculator data-orchids-id="src/app/pa..." data-orchids-name="Calculator...">
+                  <section data-orchids-id="src/compon..." data-orchids-name="section" id="roi-calcul..." ...>
+                    <div data-orchids-id="src/compon..." data-orchids-name="div" className="container ...">
+                      <div>
+                      <div data-orchids-id="src/compon..." data-orchids-name="div" className="grid lg:gr...">
+                        <div>
+                        <div data-orchids-id="src/compon..." data-orchids-name="div" className="bg-[#F9FAF...">
+                          <div>
+                          <div data-orchids-id="src/compon..." data-orchids-name="div" className="space-y-6">
+                            <div data-orchids-id="src/compon..." data-orchids-name="div" className="bg-white b...">
+                              <div>
+                              <div data-orchids-id="src/compon..." data-orchids-name="div" className="text-[32px...">
++                               5200
+-                               5,200
+                                ...
+                            ...
+                      ...
+                ...
+          ...
+        ...
+
+2026-02-24T16:23:25.736Z [console][error] Uncaught Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <InnerLayoutRouter url="/#problemas" tree={[...]} cacheNode={{lazyData:null, ...}} segmentPath={[...]}>
+          <SegmentViewNode type="page" pagePath="/orchids-p...">
+            <SegmentTrieNode>
+            <Home>
+              <div data-orchids-id="src/app/pa..." data-orchids-name="div" className="flex flex-...">
+                <Navbar>
+                <section>
+                <section>
+                <section>
+                <section>
+                <section>
+                <div>
+                <section>
+                <section>
+                <section>
+                <section>
+                <ROICalculator data-orchids-id="src/app/pa..." data-orchids-name="Calculator...">
+                  <section data-orchids-id="src/compon..." data-orchids-name="section" id="roi-calcul..." ...>
+                    <div data-orchids-id="src/compon..." data-orchids-name="div" className="container ...">
+                      <div>
+                      <div data-orchids-id="src/compon..." data-orchids-name="div" className="grid lg:gr...">
+                        <div>
+                        <div data-orchids-id="src/compon..." data-orchids-name="div" className="bg-[#F9FAF...">
+                          <div>
+                          <div data-orchids-id="src/compon..." data-orchids-name="div" className="space-y-6">
+                            <div data-orchids-id="src/compon..." data-orchids-name="div" className="bg-white b...">
+                              <div>
+                              <div data-orchids-id="src/compon..." data-orchids-name="div" className="text-[32px...">
++                               5200
+-                               5,200
+                                ...
+                            ...
+                      ...
+                ...
+          ...
+        ...
+
+2026-02-24T17:39:49.723Z [console][error] Uncaught Error: Event handlers cannot be passed to Client Component props.
+  <div data-map-index={0} data-orchids-id=... data-orchids-name=... className=... style=... onMouseEnter={function onMouseEnter} onMouseLeave=... children=...>
+                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+2026-02-24T17:44:30.782Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:45:37.409Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:46:09.382Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:46:30.101Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:39:49.723Z [console][error] Uncaught Error: Event handlers cannot be passed to Client Component props.
+  <div data-map-index={0} data-orchids-id=... data-orchids-name=... className=... style=... onMouseEnter={function onMouseEnter} onMouseLeave=... children=...>
+                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+2026-02-24T17:44:30.782Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:45:37.409Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:46:09.382Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:46:30.101Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:48:03.605Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:44:30.782Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:45:37.409Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:46:09.382Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:46:30.101Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T17:48:03.605Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-24T18:58:30.866Z [console][error] ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+Error evaluating Node.js code
+SyntaxError: Unexpected token, expected "," (14:4)
+    [at toParseError (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parse-error.ts:95:45)]
+    [at raise (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1507:19)]
+    [at unexpected (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1547:16)]
+    [at expect (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/util.ts:157:12)]
+    [at parseObjectLike (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:2084:14)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:1181:21)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:583:22)]
+    [at parseExprSubscripts (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:742:23)]
+    [at parseUpdate (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:721:21)]
+    [at parseMaybeUnary (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:683:23)]
+
+Import trace:
+  Server Component:
+    ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+    ./orchids-projects/finance-nova-rebrand/src/app/page.tsx
+2026-02-24T18:58:31.385Z [console][error] ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+Error evaluating Node.js code
+SyntaxError: Unexpected token, expected "," (14:4)
+    [at toParseError (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parse-error.ts:95:45)]
+    [at raise (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1507:19)]
+    [at unexpected (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1547:16)]
+    [at expect (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/util.ts:157:12)]
+    [at parseObjectLike (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:2084:14)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:1181:21)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:583:22)]
+    [at parseExprSubscripts (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:742:23)]
+    [at parseUpdate (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:721:21)]
+    [at parseMaybeUnary (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:683:23)]
+
+Import trace:
+  Server Component:
+    ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+    ./orchids-projects/finance-nova-rebrand/src/app/page.tsx
+2026-02-24T18:58:31.478Z [console][error] ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+Error evaluating Node.js code
+SyntaxError: Unexpected token, expected "," (14:4)
+    [at toParseError (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parse-error.ts:95:45)]
+    [at raise (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1507:19)]
+    [at unexpected (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1547:16)]
+    [at expect (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/util.ts:157:12)]
+    [at parseObjectLike (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:2084:14)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:1181:21)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:583:22)]
+    [at parseExprSubscripts (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:742:23)]
+    [at parseUpdate (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:721:21)]
+    [at parseMaybeUnary (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:683:23)]
+
+Import trace:
+  Server Component:
+    ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+    ./orchids-projects/finance-nova-rebrand/src/app/page.tsx
+2026-02-24T18:58:31.598Z [console][error] Uncaught Error: ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+Error evaluating Node.js code
+SyntaxError: Unexpected token, expected "," (14:4)
+    [at toParseError (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parse-error.ts:95:45)]
+    [at raise (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1507:19)]
+    [at unexpected (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1547:16)]
+    [at expect (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/util.ts:157:12)]
+    [at parseObjectLike (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:2084:14)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:1181:21)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:583:22)]
+    [at parseExprSubscripts (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:742:23)]
+    [at parseUpdate (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:721:21)]
+    [at parseMaybeUnary (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:683:23)]
+
+Import trace:
+  Server Component:
+    ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+    ./orchids-projects/finance-nova-rebrand/src/app/page.tsx
+
+
+2026-02-24T18:58:31.599Z [console][error] ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+Error evaluating Node.js code
+SyntaxError: Unexpected token, expected "," (14:4)
+    [at toParseError (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parse-error.ts:95:45)]
+    [at raise (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1507:19)]
+    [at unexpected (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1547:16)]
+    [at expect (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/util.ts:157:12)]
+    [at parseObjectLike (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:2084:14)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:1181:21)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:583:22)]
+    [at parseExprSubscripts (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:742:23)]
+    [at parseUpdate (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:721:21)]
+    [at parseMaybeUnary (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:683:23)]
+
+Import trace:
+  Server Component:
+    ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+    ./orchids-projects/finance-nova-rebrand/src/app/page.tsx
+2026-02-24T18:58:31.639Z [console][error] ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+Error evaluating Node.js code
+SyntaxError: Unexpected token, expected "," (14:4)
+    [at toParseError (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parse-error.ts:95:45)]
+    [at raise (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1507:19)]
+    [at unexpected (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1547:16)]
+    [at expect (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/util.ts:157:12)]
+    [at parseObjectLike (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:2084:14)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:1181:21)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:583:22)]
+    [at parseExprSubscripts (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:742:23)]
+    [at parseUpdate (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:721:21)]
+    [at parseMaybeUnary (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:683:23)]
+
+Import trace:
+  Server Component:
+    ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+    ./orchids-projects/finance-nova-rebrand/src/app/page.tsx
+2026-02-24T18:58:31.638Z [console][error] ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+Error evaluating Node.js code
+SyntaxError: Unexpected token, expected "," (14:4)
+    [at toParseError (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parse-error.ts:95:45)]
+    [at raise (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1507:19)]
+    [at unexpected (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1547:16)]
+    [at expect (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/util.ts:157:12)]
+    [at parseObjectLike (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:2084:14)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:1181:21)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:583:22)]
+    [at parseExprSubscripts (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:742:23)]
+    [at parseUpdate (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:721:21)]
+    [at parseMaybeUnary (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:683:23)]
+
+Import trace:
+  Server Component:
+    ./orchids-projects/finance-nova-rebrand/src/components/sections/benefits.tsx
+    ./orchids-projects/finance-nova-rebrand/src/app/page.tsx
+2026-02-24T19:00:58.737Z [console][error] Uncaught Error: ./orchids-projects/finance-nova-rebrand/src/components/sections/navbar.tsx
+Error evaluating Node.js code
+SyntaxError: Expected corresponding JSX closing tag for <Link>. (49:10)
+    [at toParseError (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parse-error.ts:95:45)]
+    [at raise (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1507:19)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:527:18)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElement (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:559:19)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:573:21)]
+    [at parseExprSubscripts (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:742:23)]
+    [at parseUpdate (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:721:21)]
+
+Import trace:
+  Server Component:
+    ./orchids-projects/finance-nova-rebrand/src/components/sections/navbar.tsx
+    ./orchids-projects/finance-nova-rebrand/src/app/page.tsx
+
+
+2026-02-24T19:00:58.739Z [console][error] ./orchids-projects/finance-nova-rebrand/src/components/sections/navbar.tsx
+Error evaluating Node.js code
+SyntaxError: Expected corresponding JSX closing tag for <Link>. (49:10)
+    [at toParseError (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parse-error.ts:95:45)]
+    [at raise (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1507:19)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:527:18)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElement (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:559:19)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:573:21)]
+    [at parseExprSubscripts (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:742:23)]
+    [at parseUpdate (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:721:21)]
+
+Import trace:
+  Server Component:
+    ./orchids-projects/finance-nova-rebrand/src/components/sections/navbar.tsx
+    ./orchids-projects/finance-nova-rebrand/src/app/page.tsx
+2026-02-24T19:00:58.739Z [console][error] ./orchids-projects/finance-nova-rebrand/src/components/sections/navbar.tsx
+Error evaluating Node.js code
+SyntaxError: Expected corresponding JSX closing tag for <Link>. (49:10)
+    [at toParseError (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parse-error.ts:95:45)]
+    [at raise (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1507:19)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:527:18)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElement (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:559:19)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:573:21)]
+    [at parseExprSubscripts (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:742:23)]
+    [at parseUpdate (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:721:21)]
+
+Import trace:
+  Server Component:
+    ./orchids-projects/finance-nova-rebrand/src/components/sections/navbar.tsx
+    ./orchids-projects/finance-nova-rebrand/src/app/plataforma/page.tsx
+2026-02-24T19:00:58.771Z [console][error] ./orchids-projects/finance-nova-rebrand/src/components/sections/navbar.tsx
+Error evaluating Node.js code
+SyntaxError: Expected corresponding JSX closing tag for <Link>. (49:10)
+    [at toParseError (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parse-error.ts:95:45)]
+    [at raise (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/tokenizer/index.ts:1507:19)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:527:18)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElementAt (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:483:34)]
+    [at jsxParseElement (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:559:19)]
+    [at parseExprAtom (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/plugins/jsx/index.ts:573:21)]
+    [at parseExprSubscripts (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:742:23)]
+    [at parseUpdate (/Users/gerardogarciayebra/orchids-projects/finance-nova-rebrand/node_modules/@babel/parser/src/parser/expression.ts:721:21)]
+
+Import trace:
+  Server Component:
+    ./orchids-projects/finance-nova-rebrand/src/components/sections/navbar.tsx
+    ./orchids-projects/finance-nova-rebrand/src/app/page.tsx
+2026-02-25T11:05:08.460Z [console][error] Uncaught ReferenceError: Clock is not defined
+2026-02-25T11:05:28.348Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:05:59.777Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:05:59.779Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:07:05.096Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:07:05.105Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:07:30.840Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:07:47.681Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:08:08.640Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:08:33.328Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:09:15.248Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:09:29.841Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:09:29.842Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:09:41.270Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:10:57.842Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:10:57.923Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T11:10:58.045Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T12:13:08.705Z [console][log] [Fast Refresh] done in 76ms
+2026-02-25T12:13:31.376Z [console][log] [Fast Refresh] rebuilding
+2026-02-25T12:13:31.384Z [console][log] [Fast Refresh] done in 108ms
+2026-02-25T12:13:31.404Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/
+2026-02-25T12:13:32.038Z [console][log] [Fast Refresh] rebuilding
+2026-02-25T12:13:32.069Z [console][log] [Fast Refresh] done in 93ms
+2026-02-25T12:14:01.689Z [console][log] [Fast Refresh] rebuilding
+2026-02-25T12:14:01.714Z [console][log] [Fast Refresh] done in 126ms
+2026-02-25T12:14:20.223Z [console][log] [Fast Refresh] rebuilding
+2026-02-25T12:14:20.281Z [console][log] [Fast Refresh] done in 93ms
+2026-02-25T12:14:20.285Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/
+2026-02-25T12:14:38.260Z [console][log] [Fast Refresh] rebuilding
+2026-02-25T12:14:38.292Z [console][log] [Fast Refresh] done in 105ms
+2026-02-25T12:15:02.908Z [console][log] [Fast Refresh] rebuilding
+2026-02-25T12:15:02.937Z [console][log] [Fast Refresh] done in 66ms
+2026-02-25T12:48:31.089Z [console][error] Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+2026-02-25T13:11:32.283Z [console][warn] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+2026-02-25T13:11:32.339Z [console][log] __ORCHIDS_NAVIGATE__ http://localhost:3000/
+2026-02-25T13:11:32.339Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/
+2026-02-25T13:11:32.283Z [console][warn] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+2026-02-25T13:11:32.339Z [console][log] __ORCHIDS_NAVIGATE__ http://localhost:3000/
+2026-02-25T13:11:32.339Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/
+2026-02-26T11:38:19.780Z [console][error] Uncaught ReferenceError: useTheme is not defined
+2026-02-26T11:39:09.538Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:39:31.332Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:41:30.615Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:41:47.455Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:41:54.225Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:42:35.070Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:39:09.538Z [console][warn] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:39:31.331Z [console][warn] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:41:30.615Z [console][warn] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:41:47.454Z [console][warn] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:41:54.225Z [console][warn] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:42:35.070Z [console][warn] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:38:19.780Z [console][error] Uncaught ReferenceError: useTheme is not defined
+2026-02-26T11:39:09.538Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:39:31.330Z [console][error] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree.
+2026-02-26T11:39:31.332Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:41:30.615Z [console][error] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree.
+2026-02-26T11:41:30.615Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:41:47.454Z [console][error] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree.
+2026-02-26T11:41:47.455Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:41:54.225Z [console][error] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree.
+2026-02-26T11:41:54.225Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T11:42:35.070Z [console][error] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree.
+2026-02-26T11:42:35.070Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-26T16:14:16.799Z [console][error] Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+2026-02-26T16:47:58.573Z [console][warn] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+2026-02-26T16:47:58.618Z [console][log] __ORCHIDS_NAVIGATE__ http://localhost:3000/plataforma
+2026-02-26T16:49:25.043Z [console][warn] [Fast Refresh] rebuilding
+2026-02-26T16:49:25.219Z [console][warn] [Fast Refresh] done in 68ms
+2026-02-26T16:49:25.241Z [console][log] __ORCHIDS_NAVIGATE__ http://localhost:3000/plataforma
+2026-02-26T16:50:09.399Z [console][warn] [Fast Refresh] rebuilding
+2026-02-26T16:50:09.537Z [console][warn] [Fast Refresh] done in 95ms
+2026-02-26T16:50:09.565Z [console][log] __ORCHIDS_NAVIGATE__ http://localhost:3000/plataforma
+2026-02-26T16:47:58.618Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/plataforma
+2026-02-26T16:49:25.042Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T16:49:25.219Z [console][log] [Fast Refresh] done in 68ms
+2026-02-26T16:49:25.241Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/plataforma
+2026-02-26T16:50:09.398Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T16:50:09.537Z [console][log] [Fast Refresh] done in 95ms
+2026-02-26T16:50:09.565Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/plataforma
+2026-02-26T16:49:25.231Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/finance-nova-rebrand/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/37cf7_next_dist_b039b1b1._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_favicon_ico_mjs_ba997779._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+15:I["[project]/orchids-projects/finance-nova-rebrand/src/components/theme-provider.tsx [app-client] (ecmascript)",["/_next/static/chunks/orchids-projects_finance-nova-rebrand_b6313566._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_layout_tsx_afdf708e._.js"],"ThemeProvider"]
+17:I["[project]/orchids-projects/finance-nova-rebrand/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/37cf7_next_dist_b039b1b1._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_favicon_ico_mjs_ba997779._.js"],"default"]
+19:I["[project]/orchids-projects/finance-nova-rebrand/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/37cf7_next_dist_b039b1b1._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_favicon_ico_mjs_ba997779._.js"],"default"]
+28:I["[project]/orchids-projects/finance-nova-rebrand/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/orchids-projects_finance-nova-rebrand_b6313566._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_layout_tsx_afdf708e._.js"],"VisualEditsMessenger"]
+34:I["[project]/orchids-projects/finance-nova-rebrand/src/components/sections/navbar.tsx [app-client] (ecmascript)",["/_next/static/chunks/orchids-projects_finance-nova-rebrand_b6313566._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_layout_tsx_afdf708e._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_components_sections_80141776._.js","/_next/static/... [truncated]
+2026-02-26T16:50:09.551Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/finance-nova-rebrand/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/37cf7_next_dist_b039b1b1._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_favicon_ico_mjs_ba997779._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+15:I["[project]/orchids-projects/finance-nova-rebrand/src/components/theme-provider.tsx [app-client] (ecmascript)",["/_next/static/chunks/orchids-projects_finance-nova-rebrand_b6313566._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_layout_tsx_afdf708e._.js"],"ThemeProvider"]
+17:I["[project]/orchids-projects/finance-nova-rebrand/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/37cf7_next_dist_b039b1b1._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_favicon_ico_mjs_ba997779._.js"],"default"]
+19:I["[project]/orchids-projects/finance-nova-rebrand/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/37cf7_next_dist_b039b1b1._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_favicon_ico_mjs_ba997779._.js"],"default"]
+28:I["[project]/orchids-projects/finance-nova-rebrand/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/orchids-projects_finance-nova-rebrand_b6313566._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_layout_tsx_afdf708e._.js"],"VisualEditsMessenger"]
+34:I["[project]/orchids-projects/finance-nova-rebrand/src/components/sections/navbar.tsx [app-client] (ecmascript)",["/_next/static/chunks/orchids-projects_finance-nova-rebrand_b6313566._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_app_layout_tsx_afdf708e._.js","/_next/static/chunks/orchids-projects_finance-nova-rebrand_src_components_sections_80141776._.js","/_next/static/... [truncated]
+2026-03-02T10:57:19.118Z [console][error] Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+2026-03-02T11:10:26.599Z [console][error] Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+2026-03-02T16:18:49.573Z [console][error] Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+2026-03-02T16:19:55.279Z [console][log] __ORCHIDS_NAVIGATE__ http://localhost:3000/plataforma
+2026-03-02T16:18:49.559Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/
+2026-03-02T16:18:49.573Z [console][warn] Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+2026-03-02T16:19:55.279Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/plataforma
+2026-03-02T19:27:37.814Z [console][error] Uncaught Error: useCookieConsent must be used within CookieConsentProvider
+2026-03-02T19:27:37.814Z [console][error] Uncaught Error: useCookieConsent must be used within CookieConsentProvider
+2026-03-02T19:56:18.923Z [console][warn] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+2026-03-02T19:56:18.958Z [console][log] __ORCHIDS_NAVIGATE__ http://localhost:3000/agentnova
+2026-03-02T19:56:18.958Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/agentnova
+2026-03-02T19:59:37.043Z [console][warn] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+2026-03-02T19:59:37.085Z [console][log] __ORCHIDS_NAVIGATE__ http://localhost:3000/agentnova
+2026-03-02T19:59:37.085Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3000/agentnova

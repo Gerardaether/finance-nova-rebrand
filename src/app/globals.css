@@ -1,0 +1,380 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=IBM+Plex+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ═══════════════════════════════════════════════════════════════════
+   THEME SYSTEM — Financenova
+   All components reference these CSS vars. Toggle .light on <html>
+   to switch themes. Dark is default (no class needed).
+═══════════════════════════════════════════════════════════════════ */
+
+/* ── Dark theme (default) ───────────────────────────────────────── */
+:root {
+  /* Backgrounds */
+  --fn-bg:              #060D18;
+  --fn-bg-alt:          #070F1C;
+  --fn-surface:         #0C1624;
+  --fn-surface-hover:   #0F1E30;
+  --fn-surface-alt:     #0A1520;
+
+  /* Borders */
+  --fn-border:          rgba(255,255,255,0.06);
+  --fn-border-strong:   rgba(255,255,255,0.12);
+
+  /* Text */
+  --fn-text:            #F0F4F8;
+  --fn-text-muted:      rgba(255,255,255,0.45);
+  --fn-text-faint:      rgba(255,255,255,0.25);
+  --fn-text-ultra-faint:rgba(255,255,255,0.15);
+
+  /* Gold accent */
+  --fn-gold:            #D4AF37;
+  --fn-gold-hover:      #C9A530;
+  --fn-gold-bright:     #F5D76E;
+  --fn-gold-bg:         rgba(212,175,55,0.07);
+  --fn-gold-bg-hover:   rgba(212,175,55,0.13);
+  --fn-gold-border:     rgba(212,175,55,0.2);
+  --fn-gold-border-strong: rgba(212,175,55,0.35);
+
+  /* Navy accent */
+  --fn-navy:            #002B49;
+  --fn-navy-bg:         rgba(0,43,73,0.3);
+
+  /* Overlays */
+  --fn-glow-top: radial-gradient(ellipse 120% 80% at 60% 0%, rgba(0,43,73,0.35) 0%, transparent 65%);
+  --fn-glow-center: radial-gradient(ellipse 80% 60% at 50% 50%, rgba(0,20,40,0.5) 0%, transparent 70%);
+
+  /* CTA button */
+  --fn-cta-bg:          #D4AF37;
+  --fn-cta-text:        #060D18;
+  --fn-cta-hover:       #C9A530;
+
+  /* Ghost button */
+  --fn-ghost-bg:        rgba(255,255,255,0.05);
+  --fn-ghost-text:      rgba(255,255,255,0.75);
+  --fn-ghost-border:    rgba(255,255,255,0.10);
+  --fn-ghost-bg-hover:  rgba(255,255,255,0.09);
+
+  /* Input */
+  --fn-input-bg:        #0A1520;
+  --fn-input-border:    #1A2B3F;
+
+  /* Window chrome */
+  --fn-chrome:          #070F1C;
+  --fn-chrome-alt:      #08111E;
+
+  /* Navbar */
+  --fn-nav-bg:          rgba(6,13,24,0.95);
+  --fn-nav-border:      rgba(255,255,255,0.05);
+
+  /* Footer */
+  --fn-footer-bg:       #001122;
+  --fn-footer-border:   #1E2B3F;
+
+  /* Grid/dot overlays */
+  --fn-grid-line:       rgba(255,255,255,0.025);
+  --fn-dot:             rgba(255,255,255,0.07);
+
+  /* Shadows */
+  --fn-shadow-card:     0 8px 32px rgba(0,0,0,0.4);
+  --fn-shadow-modal:    0 24px 64px rgba(0,0,0,0.5);
+  --fn-shadow-glow:     0 0 40px rgba(212,175,55,0.12);
+}
+
+/* ── Light theme ────────────────────────────────────────────────── */
+  html.light {
+    /* Backgrounds */
+    --fn-bg:              #F6F8FA;
+    --fn-bg-alt:          #EEF1F5;
+    --fn-surface:         #FFFFFF;
+    --fn-surface-hover:   #F0F3F7;
+    --fn-surface-alt:     #F9FAFB;
+
+    /* Borders */
+    --fn-border:          rgba(0,0,0,0.08);
+    --fn-border-strong:   rgba(0,0,0,0.16);
+
+    /* Text */
+    --fn-text:            #0A1B2E;
+    --fn-text-muted:      rgba(10,27,46,0.70);
+    --fn-text-faint:      rgba(10,27,46,0.56);
+    --fn-text-ultra-faint:rgba(10,27,46,0.40);
+
+
+  /* Gold accent stays the same */
+  --fn-gold:            #B8972A;
+  --fn-gold-hover:      #A38424;
+  --fn-gold-bright:     #D4AF37;
+  --fn-gold-bg:         rgba(180,145,40,0.08);
+  --fn-gold-bg-hover:   rgba(180,145,40,0.15);
+  --fn-gold-border:     rgba(180,145,40,0.25);
+  --fn-gold-border-strong: rgba(180,145,40,0.45);
+
+  /* Navy accent */
+  --fn-navy:            #002B49;
+  --fn-navy-bg:         rgba(0,43,73,0.06);
+
+  /* Overlays — lighter */
+  --fn-glow-top: radial-gradient(ellipse 100% 70% at 60% 0%, rgba(0,43,73,0.06) 0%, transparent 60%);
+  --fn-glow-center: radial-gradient(ellipse 80% 60% at 50% 50%, rgba(0,43,73,0.04) 0%, transparent 70%);
+
+  /* CTA button */
+  --fn-cta-bg:          #002B49;
+  --fn-cta-text:        #FFFFFF;
+  --fn-cta-hover:       #003560;
+
+  /* Ghost button */
+  --fn-ghost-bg:        rgba(0,0,0,0.04);
+  --fn-ghost-text:      rgba(10,27,46,0.75);
+  --fn-ghost-border:    rgba(0,0,0,0.12);
+  --fn-ghost-bg-hover:  rgba(0,0,0,0.07);
+
+  /* Input */
+  --fn-input-bg:        #FFFFFF;
+  --fn-input-border:    #D1D9E0;
+
+  /* Window chrome */
+  --fn-chrome:          #F0F3F7;
+  --fn-chrome-alt:      #E8ECF1;
+
+  /* Navbar */
+  --fn-nav-bg:          rgba(246,248,250,0.96);
+  --fn-nav-border:      rgba(0,0,0,0.07);
+
+  /* Footer */
+  --fn-footer-bg:       #0A1B2E;
+  --fn-footer-border:   #1E2B3F;
+
+  /* Grid/dot overlays */
+  --fn-grid-line:       rgba(0,0,0,0.04);
+  --fn-dot:             rgba(0,0,0,0.06);
+
+  /* Shadows */
+  --fn-shadow-card:     0 4px 20px rgba(0,0,0,0.08);
+  --fn-shadow-modal:    0 16px 48px rgba(0,0,0,0.12);
+  --fn-shadow-glow:     0 0 32px rgba(180,145,40,0.10);
+}
+
+/* ── Tailwind theme tokens ──────────────────────────────────────── */
+@theme {
+  --font-sans:    "Inter", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", "IBM Plex Sans", sans-serif;
+  --font-mono:    "IBM Plex Mono", ui-monospace, monospace;
+  --radius-lg: 12px;
+  --radius-md: 8px;
+  --radius-sm: 4px;
+}
+
+/* ── Base ───────────────────────────────────────────────────────── */
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 16px;
+  }
+
+  body {
+    background-color: var(--fn-bg);
+    color: var(--fn-text);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  ul, ol { list-style: none; padding: 0; margin: 0; }
+}
+
+/* ── Utility classes ────────────────────────────────────────────── */
+@layer utilities {
+
+  /* Standard section padding */
+  .section-padding { padding-top: 120px; padding-bottom: 120px; }
+
+  /* Theme-aware card */
+  .fn-card {
+    background-color: var(--fn-surface);
+    border: 1px solid var(--fn-border);
+    border-radius: 12px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.35s ease;
+  }
+  .fn-card:hover {
+    border-color: var(--fn-gold-border);
+    box-shadow: var(--fn-shadow-card);
+  }
+
+  /* Theme-aware eyebrow badge */
+  .badge-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 14px;
+    border: 1px solid var(--fn-gold-border);
+    border-radius: 100px;
+    background-color: var(--fn-gold-bg);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--fn-gold);
+    transition: all 0.35s ease;
+  }
+
+  /* Thin gold rule */
+  .gold-rule {
+    height: 1px;
+    width: 48px;
+    background: linear-gradient(90deg, var(--fn-gold), transparent);
+  }
+
+  /* Glow dot */
+  .glow-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background-color: var(--fn-gold);
+    box-shadow: 0 0 8px rgba(212,175,55,0.6);
+    animation: pulse-glow 2s ease-in-out infinite;
+    display: inline-block;
+  }
+
+  /* Grid overlay */
+  .grid-overlay {
+    background-image:
+      linear-gradient(var(--fn-grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--fn-grid-line) 1px, transparent 1px);
+    background-size: 60px 60px;
+    animation: grid-fade-in 1s ease-out both;
+  }
+
+  /* Dot overlay */
+  .dot-overlay {
+    background-image: radial-gradient(var(--fn-dot) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  /* Primary CTA button */
+  .fn-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: var(--fn-cta-bg);
+    color: var(--fn-cta-text);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 12px 28px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .fn-btn-primary:hover {
+    background-color: var(--fn-cta-hover);
+    box-shadow: 0 0 24px rgba(212,175,55,0.25);
+  }
+  html.light .fn-btn-primary:hover {
+    box-shadow: 0 4px 20px rgba(0,43,73,0.3);
+  }
+
+  /* Ghost/secondary button */
+  .fn-btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: var(--fn-ghost-bg);
+    color: var(--fn-ghost-text);
+    border: 1px solid var(--fn-ghost-border);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 12px 28px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .fn-btn-ghost:hover {
+    background-color: var(--fn-ghost-bg-hover);
+    border-color: var(--fn-border-strong);
+    color: var(--fn-text);
+  }
+
+  /* Shimmer text (gold) */
+  .shimmer-text {
+    background: linear-gradient(90deg, var(--fn-gold) 0%, var(--fn-gold-bright) 40%, var(--fn-gold) 80%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 3s linear infinite;
+  }
+
+  /* Glow card (hover spotlight effect) */
+  .glow-card {
+    position: relative;
+    background: var(--fn-surface);
+    border: 1px solid var(--fn-border);
+    border-radius: 12px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.35s ease;
+    overflow: hidden;
+  }
+  .glow-card:hover {
+    border-color: var(--fn-gold-border);
+    box-shadow: var(--fn-shadow-card), 0 0 0 1px var(--fn-gold-bg);
+  }
+}
+
+/* ── Animations ─────────────────────────────────────────────────── */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 8px rgba(212,175,55,0.6); }
+  50%       { box-shadow: 0 0 16px rgba(212,175,55,0.9); }
+}
+@keyframes float-up {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes grid-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes scan-line {
+  0%   { transform: translateY(-100%); opacity: 0; }
+  10%  { opacity: 0.6; }
+  90%  { opacity: 0.6; }
+  100% { transform: translateY(100vh); opacity: 0; }
+}
+
+.animate-float   { animation: float-up 4s ease-in-out infinite; }
+.animate-fade-up { animation: fade-up 0.7s ease-out both; }
+
+/* ── Theme transition on all themed elements ────────────────────── */
+section, nav, footer {
+  transition-property: background-color, border-color, color;
+  transition-duration: 0.35s;
+  transition-timing-function: ease;
+}
+
+/* ── Hide Next.js error overlay ─────────────────────────────────── */
+nextjs-portal { display: none !important; }
