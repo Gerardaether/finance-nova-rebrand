@@ -165,6 +165,26 @@
   --radius-lg: 12px;
   --radius-md: 8px;
   --radius-sm: 4px;
+  --color-fn-dark: #0A1428;
+  --color-fn-dark-2: #0F1B2E;
+  --color-fn-dark-3: #142440;
+  --color-fn-light: #FAFAF7;
+  --color-fn-light-2: #F4F5F0;
+  --color-fn-light-3: #EDEEE8;
+  --color-fn-navy: #0F1B2E;
+  --color-fn-navy-2: #1A2D52;
+  --color-fn-gold: #C9A961;
+  --color-fn-gold-dark: #A88B47;
+  --color-fn-gold-soft: #D4B675;
+  --color-fn-gold-bg: #F7F2E6;
+  --color-text-mid: #4A5568;
+  --color-text-mute: #8A94A6;
+  --color-light-dim: #B8C2D1;
+  --color-light-mute: #7B8AA3;
+  --color-status-green: #2D9F6F;
+  --color-status-amber: #D49B3A;
+  --color-status-red: #C75B5B;
+  --color-status-blue: #4A7AB3;
 }
 
 /* ── Base ───────────────────────────────────────────────────────── */
@@ -335,6 +355,71 @@
     border-color: var(--fn-gold-border);
     box-shadow: var(--fn-shadow-card), 0 0 0 1px var(--fn-gold-bg);
   }
+
+  .fn-rebrand-hero {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .fn-rebrand-hero::before {
+    content: "";
+    position: absolute;
+    top: -10%;
+    right: -10%;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(201, 169, 97, 0.1), transparent 70%);
+    pointer-events: none;
+  }
+
+  .fn-rebrand-hero::after {
+    content: "";
+    position: absolute;
+    bottom: -30%;
+    left: -10%;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(26, 45, 82, 0.6), transparent 70%);
+    pointer-events: none;
+  }
+
+  .fn-rebrand-cta {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .fn-rebrand-cta::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at top right, rgba(201, 169, 97, 0.16), transparent 40%),
+      radial-gradient(circle at bottom left, rgba(26, 45, 82, 0.55), transparent 48%);
+    pointer-events: none;
+  }
+
+  .fn-rebrand-roi {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .fn-rebrand-roi::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at top left, rgba(201, 169, 97, 0.12), transparent 30%),
+      radial-gradient(circle at bottom right, rgba(26, 45, 82, 0.5), transparent 45%);
+    pointer-events: none;
+  }
+
+  .fn-rebrand-pulse-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 9999px;
+    background: #E5B86A;
+    animation: fn-rebrand-pulse 1.8s infinite;
+  }
 }
 
 /* ── Animations ─────────────────────────────────────────────────── */
@@ -364,6 +449,11 @@
   10%  { opacity: 0.6; }
   90%  { opacity: 0.6; }
   100% { transform: translateY(100vh); opacity: 0; }
+}
+
+@keyframes fn-rebrand-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(229, 184, 106, 0.6); }
+  50% { box-shadow: 0 0 0 6px rgba(229, 184, 106, 0); }
 }
 
 .animate-float   { animation: float-up 4s ease-in-out infinite; }
